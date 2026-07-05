@@ -115,3 +115,21 @@ docker run -it -p 8000:8000 --name my-container my-image
 * `my-image` → The image from which the container is created.
 
 > Note: Using meaningful container names makes it easier to manage containers with commands such as `docker start`, `docker stop`, `docker logs`, and `docker exec`.
+
+#### Show list of all images
+
+```bash
+docker images
+```
+
+#### Show list of running containers
+
+```bash
+docker ps
+```
+
+#### Show list of all containers
+
+```bash
+docker ps -a
+```
