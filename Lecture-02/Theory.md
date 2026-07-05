@@ -1,4 +1,4 @@
-# Dockerize a Node.js Application
+# DOCKERIZE A NODE.JS APPLICAITON
 
 Create a file named **`Dockerfile`** in the root directory of your project. The file name must be exactly **`Dockerfile`** (without any file extension).
 
